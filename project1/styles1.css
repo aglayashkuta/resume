@@ -1,0 +1,113 @@
+*{font-family: 'Montserra', 'Times New Roman', sans-serif, 'Arial', 'Verdana';
+  color: #1C1C1C;
+  
+}
+
+
+.style_h1{font-size:50px;
+          position: absolute; top: 100px; left:360px;
+          margin:-7px;
+          padding:auto;
+}
+
+
+.style_img{border-radius:50%;
+           width:250px;
+           height:250px;
+           object-fit: contain;
+           position:relative; top: 5px; right:-10px;
+           padding:auto;
+           margin-bottom: 10px;
+}
+
+span{font-size: 20px;
+
+}
+
+.gmail_style{text-align: center;
+
+}
+
+p{font-weight:bold;
+  font-size:25px;
+}
+
+
+.p_margin{margin-bottom:0px ;
+          margin-left: 45px;
+          text-align: center;
+          color:#a38501c2;
+}
+
+
+.span_teams{font-family: 'Times New Roman', sans-serif, 'Arial', 'Verdana';
+         
+         
+}
+
+.vk_style{margin-left: 200px;
+          margin-right: 150px;
+         
+}
+
+.github_style{margin-left: 100px;
+             
+              
+}
+
+strong{color: #a38501c2;
+      
+      
+}
+        
+
+
+
+
+  
+.section1{display:flex;
+        flex-direction:row;
+        justify-content:end;
+        column-gap:35px;
+        
+}
+
+
+.section2{display:flex;
+        flex-direction:row;
+        justify-content:end;
+        column-gap:35px;
+
+}
+
+
+.block1{flex-basis:300px;
+        width:100%;
+}
+
+.block2{flex-basis:300px;
+        width:100%;
+}
+
+.block3{flex-basis:300px;
+        width:100%;
+}
+
+.block4{flex-basis:300px;
+        width:100%;
+}
+
+.block5{flex-basis:270px;
+    width:100%;
+    align-items:start;
+    padding-top: 30px;
+}
+
+
+
+    
+
+    
+
+
+
